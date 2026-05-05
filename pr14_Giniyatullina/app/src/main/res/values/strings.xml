@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">pr14_Giniyatullina</string>
+    <string name="settings">Настройки</string>
+    <string name="profile">Профиль пользователя ></string>
+    <string name="date">Дата и время ></string>
+    <string name="zvyk">Настройки звука ></string>
+    <string name="obnova">Проверить обновления ></string>
+</resources>
